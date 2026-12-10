@@ -1,0 +1,6 @@
+{
+  "name": "NEON RUSH 3D",
+  "description": "Futuristic 3D neon arcade racing game with AI opponents, dual camera views, drift physics, and responsive PC & mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
